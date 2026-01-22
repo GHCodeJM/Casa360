@@ -1,0 +1,9 @@
+mixin progress-linear(progress)
+  // Linear progress bar
+  article.progress-linear
+    .progress-header.progress-linear-header
+      p.progress-linear-title= progress.title
+    .progress-body.progress-linear-body
+      .progress-bar-linear-wrap
+        .progress-bar-linear.progress-linear-bar
+      span.progress-value.progress-linear-counter= progress.valueTo
